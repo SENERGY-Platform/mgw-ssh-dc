@@ -1,4 +1,4 @@
-FROM golang:1.19 AS builder
+FROM golang:1.27 AS builder
 
 COPY . /go/src/app
 WORKDIR /go/src/app
